@@ -324,8 +324,8 @@ ul { list-style: none; }
   Icon 44px → offset positions (icon top-left corner):
     Top    = translate(122px,   0px)  → center di (144, 22) = lurus dengan gap vertical x=144
     Right  = translate(244px, 122px)  → center di (266,144) = lurus dengan gap horizontal y=144
-    Bottom = translate(122px, 244px)
-    Left   = translate(  0px, 122px)
+    Bottom = translate(122px, 244px)   → center di (144,266) = lurus dengan gap vertical x=144
+    Left   = translate(  0px, 122px)   → center di (  0,144) = lurus dengan gap horizontal y=144
 */
 @keyframes orbitWA {
   0%,3.75%        { transform: translate(122px,  0px)   rotate(0deg); }
@@ -516,8 +516,8 @@ ul { list-style: none; }
 .btn-order:hover { background: rgba(37,211,102,0.22); transform: translateY(-2px); box-shadow: 0 0 20px rgba(37,211,102,0.2); }
 .wa-icon { width: 20px; height: 20px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
 
-/* ========== STOK FF CARD ========== */
-.stok-ff-card {
+.stok-ff-card,
+.stok-ml-card {
   padding: 0 !important;
   display: flex !important;
   flex-direction: column !important;
@@ -531,7 +531,9 @@ ul { list-style: none; }
 }
 
 .stok-ff-card::before,
-.stok-ff-card::after {
+.stok-ff-card::after,
+.stok-ml-card::before,
+.stok-ml-card::after {
   display: none;
 }
 
@@ -762,18 +764,19 @@ ul { list-style: none; }
 /* Layout Grid khusus untuk STOK FF Cards - 4 kolom di desktop */
 @media (min-width: 1024px) {
   /* Ketika ada STOK FF cards, ubah grid menjadi 4 kolom */
-  .product-grid:has(.stok-ff-card) {
+  .product-grid:has(.stok-ff-card, .stok-ml-card) {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
 /* Responsive untuk mobile */
 @media (max-width: 768px) {
-  .product-grid:has(.stok-ff-card) {
+  .product-grid:has(.stok-ff-card, .stok-ml-card) {
     grid-template-columns: 1fr;
   }
 
-  .stok-ff-card {
+  .stok-ff-card,
+  .stok-ml-card {
     flex-direction: column;
     min-height: auto;
   }
@@ -1301,37 +1304,37 @@ ul { list-style: none; }
   /* === ORBIT ICONS – MOBILE FIX ===
      Card 80px, gap 16px, padding 26px → wrapper 228px
      Gap center: 26+80+8 = 114px → icon (36px) offset = 114-18 = 96px
-     Far edge:   228-36 = 192px
+     Far edge:     228-36 =  192px
   */
-  .float-social { width: 36px; height: 36px; font-size: 16px; }
+  .float-social { width: 36px; height: 36px; font-size:  16px; }
   .float-social img { width: 18px; height: 18px; }
 
   @keyframes orbitWA {
     0%,3.75%      { transform: translate(96px,  0px)   rotate(0deg); }
     11.25%,28.75% { transform: translate(192px, 96px)  rotate(90deg); }
-    36.25%,53.75% { transform: translate( 96px,192px)  rotate(180deg); }
+    36.25%,53.75% { transform: translate(96px,192px)  rotate(180deg); }
     61.25%,78.75% { transform: translate(  0px, 96px)  rotate(270deg); }
-    86.25%,100%   { transform: translate( 96px,  0px)  rotate(360deg); }
+    86.25%,100%   { transform: translate(96px,  0px)  rotate(360deg); }
   }
   @keyframes orbitIG {
     0%,3.75%      { transform: translate(192px, 96px)  rotate(0deg); }
-    11.25%,28.75% { transform: translate( 96px,192px)  rotate(90deg); }
+    11.25%,28.75% { transform: translate(96px,192px)  rotate(90deg); }
     36.25%,53.75% { transform: translate(  0px, 96px)  rotate(180deg); }
-    61.25%,78.75% { transform: translate( 96px,  0px)  rotate(270deg); }
+    61.25%,78.75% { transform: translate(96px,  0px)  rotate(270deg); }
     86.25%,100%   { transform: translate(192px, 96px)  rotate(360deg); }
   }
   @keyframes orbitTT {
-    0%,3.75%      { transform: translate( 96px,192px)  rotate(0deg); }
+    0%,3.75%      { transform: translate(96px,192px)  rotate(0deg); }
     11.25%,28.75% { transform: translate(  0px, 96px)  rotate(90deg); }
-    36.25%,53.75% { transform: translate( 96px,  0px)  rotate(180deg); }
+    36.25%,53.75% { transform: translate(96px,  0px)  rotate(180deg); }
     61.25%,78.75% { transform: translate(192px, 96px)  rotate(270deg); }
-    86.25%,100%   { transform: translate( 96px,192px)  rotate(360deg); }
+    86.25%,100%   { transform: translate(96px,192px)  rotate(360deg); }
   }
   @keyframes orbitLT {
     0%,3.75%      { transform: translate(  0px, 96px)  rotate(0deg); }
-    11.25%,28.75% { transform: translate( 96px,  0px)  rotate(90deg); }
+    11.25%,28.75% { transform: translate(96px,  0px)  rotate(90deg); }
     36.25%,53.75% { transform: translate(192px, 96px)  rotate(180deg); }
-    61.25%,78.75% { transform: translate( 96px,192px)  rotate(270deg); }
+    61.25%,78.75% { transform: translate(96px,192px)  rotate(270deg); }
     86.25%,100%   { transform: translate(  0px, 96px)  rotate(360deg); }
   }
 }

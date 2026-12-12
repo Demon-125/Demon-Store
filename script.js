@@ -2,9 +2,9 @@
 //  DEMON STORE – script.js
 // ============================================
 
-// ---- STOK FF IMAGE SLIDER ----
+// ---- STOK FF / STOK ML IMAGE SLIDER ----
 function nextStokImage(btn) {
-  const card = btn.closest('.stok-ff-card');
+  const card = btn.closest('.stok-ff-card, .stok-ml-card');
   const images = card.querySelectorAll('.stok-image');
   const dots = card.querySelectorAll('.stok-slider-dot');
   const currentImg = card.querySelector('.stok-image.active');
@@ -19,7 +19,7 @@ function nextStokImage(btn) {
 }
 
 function prevStokImage(btn) {
-  const card = btn.closest('.stok-ff-card');
+  const card = btn.closest('.stok-ff-card, .stok-ml-card');
   const images = card.querySelectorAll('.stok-image');
   const dots = card.querySelectorAll('.stok-slider-dot');
   const currentImg = card.querySelector('.stok-image.active');
@@ -295,7 +295,7 @@ function applyFilter(filter) {
     let show = false;
     if (filter === 'all') {
       // Tab Semua: tampilkan yang popular, kecuali stok-ff
-      show = popular && cat !== 'stok-ff';
+      show = popular && cat !== 'stok-ff' && cat !== 'stok-ml';
     } else {
       // Tab kategori: cocokkan persis dengan data-category
       show = (cat === filter);
@@ -326,7 +326,7 @@ tabBtns.forEach(btn => {
       let show = false;
       if (filter === 'all') {
         // Tab Semua: hanya tampilkan produk populer, kecuali stok-ff
-        show = popular && cat !== 'stok-ff';
+        show = popular && cat !== 'stok-ff' && cat !== 'stok-ml';
       } else {
         // Tab kategori: cocokkan persis dengan data-category
         show = (cat === filter);

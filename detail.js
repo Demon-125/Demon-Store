@@ -369,7 +369,25 @@ const accountsData = {
     },
     description: 'Akun Free Fire terbaik dengan level 65 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
     waPhone: '+6283835989728'
-  }
+  },
+  'ML-001': {
+    id: 'ML-001', 
+    category: 'MOBILE LEGENDS', 
+    title: 'ML-001', 
+    sku: 'ML001-LVL64', 
+    status: 'SOLD OUT', 
+    price: 'Rp 100.000', 
+    priceRaw: 100000,
+    images: ['ML-001/sampul.png', 'ML-001/profile.jpeg', 'ML-001/profile1.jpeg', 'ML-001/profile2.jpeg', 'ML-001/profile3.jpeg', 'ML-001/profile4.jpeg'], 
+    specs: { 
+      level: '64', 
+      email: 'Terverifikasi', 
+      garansi: '15 Hari', 
+      condition: 'Siap Main' 
+    },
+    description: 'Akun Mobile Legends premium dengan level 64 dan koleksi skin lengkap. Email sudah terverifikasi dan siap untuk dimainkan langsung. Akun ini cocok untuk pemain yang menginginkan akun berkualitas tinggi dengan berbagai pilihan hero dan skin eksklusif.', 
+    waPhone: '+6283835989728'
+  },
 };
 
 // Get account ID dari URL parameter
@@ -517,7 +535,7 @@ function orderViaWhatsApp() {
   const waPhone = account.waPhone.replace('+', '');
   const message = `Halo Demon Store, saya tertarik dengan akun ${account.id}. Masih ada stok? Detailnya:\n- SKU: ${account.sku}\n- Level: ${account.specs.level}\n- Harga: ${account.price}\n\nTolong kirim info lebih lengkap dan proses pembeliannya.`;
 
-  const waUrl = `https://wa.me/${+6283835989728}?text=${encodeURIComponent(message)}`;
+  const waUrl = `https://wa.me/${waPhone}?text=${encodeURIComponent(message)}`;
   window.open(waUrl, '_blank');
 }
 

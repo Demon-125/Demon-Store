@@ -199,6 +199,7 @@
         <button class="tab-btn active" data-tab="all" id="tab-all">Semua</button>
         <button class="tab-btn" data-tab="akun" id="tab-akun">🎮 Akun Game</button>
         <button class="tab-btn" data-tab="stok-ff" id="tab-stok-ff">📦 STOK FF</button>
+        <button class="tab-btn" data-tab="stok-ml" id="tab-stok-ml">📦 STOK ML</button>
         <button class="tab-btn" data-tab="ff" id="tab-ff">🔥 Top Up FF</button>
         <button class="tab-btn" data-tab="ml" id="tab-ml">💎 Top Up ML</button>
         <button class="tab-btn" data-tab="joki" id="tab-joki">⚔️ Joki Game ML</button>
@@ -655,6 +656,25 @@
           </div>
         </div>
 
+
+        <!-- STOK ML CARDS -->
+        <div class="product-card stok-ml-card" data-category="stok-ml" data-popular="false" onclick="window.location.href='detail.html?id=ML-001'" style="cursor: pointer;">
+          <div class="stok-slider-wrapper">
+            <div class="stok-images-gallery"><img src="ML-001/sampul.png" alt="ML-001" class="stok-image active" /></div>
+            <div class="stok-slider-nav stok-slider-prev" onclick="event.stopPropagation(); prevStokImage(this)"><i class="fas fa-arrow-left"></i></div>
+            <div class="stok-slider-nav stok-slider-next" onclick="event.stopPropagation(); nextStokImage(this)"><i class="fas fa-arrow-right"></i></div>
+            <div class="stok-slider-dots"><div class="stok-slider-dot active" onclick="event.stopPropagation(); goToStokImage(this, 0)"></div></div>
+          </div>
+          <div class="stok-content-wrapper">
+            <div class="stok-badge-category">MOBILE LEGENDS</div>
+            <div class="stok-account-id">ML-001</div>
+            <div class="stok-desc"><p>Akun Level 64</p></div>
+            <div class="stok-status">Sold Out</div>
+            <div class="stok-warranty">✓ Bergaransi</div>
+            <div class="stok-bestseller">⭐ Best Seller</div>
+            <div class="stok-price">Harga: <span>Rp 100.000</span></div>
+          </div>
+        </div>
 
         <!-- TOP UP FF – INTRO CARD (tampil di tab Semua) -->
         <div class="product-card" data-category="ff-intro" data-popular="true">
