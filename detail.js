@@ -389,6 +389,25 @@ const accountsData = {
     description: 'Akun Free Fire terbaik dengan level 60 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
     waPhone: '+6283835989728'
   },
+  'FF-021': {
+    id: 'FF-021',
+    category: 'FREE FIRE',
+    title: 'FF-021',
+    sku: 'FF021-LVL72', 
+    status: 'READY',
+    price: 'Rp 3.000.000',
+    priceRaw: 3000000,
+    images: ['FF-021/sampul.png', 'FF-021/profile1.jpeg', 'FF-021/profile2.jpeg', 'FF-021/profile3.jpeg', 'FF-021/profile4.jpeg', 'FF-021/profile5.jpeg', 'FF-021/profile6.jpeg', 'FF-021/profile7.jpeg','FF-021/profile8.jpeg'],
+    specs: {
+      level: '72',
+      email: 'Terverifikasi',
+      skins: '35+ Skin Pilihan',
+      garansi: '15 Hari',
+      condition: 'Siap Main '
+    },
+    description: 'Akun Free Fire terbaik dengan level 72 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
+    waPhone: '+6283835989728'
+  },
   'ML-001': {
     id: 'ML-001', 
     category: 'MOBILE LEGENDS', 
