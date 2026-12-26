@@ -408,6 +408,44 @@ const accountsData = {
     description: 'Akun Free Fire terbaik dengan level 72 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
     waPhone: '+6283835989728'
   },
+  'FF-022': {
+    id: 'FF-022',
+    category: 'FREE FIRE',
+    title: 'FF-022',
+    sku: 'FF022-LVL62', 
+    status: 'SOLD OUT',
+    price: 'Rp 300.000',
+    priceRaw: 300000,
+    images: ['FF-022/sampul.png', 'FF-022/profile1.jpeg', 'FF-022/profile2.jpeg', 'FF-022/profile3.jpeg', 'FF-022/profile4.jpeg', 'FF-022/profile5.jpeg', 'FF-022/profile6.jpeg'],
+    specs: {
+      level: '62',
+      email: 'Terverifikasi',
+      skins: '35+ Skin Pilihan',
+      garansi: '15 Hari',
+      condition: 'Siap Main '
+    },
+    description: 'Akun Free Fire terbaik dengan level 62 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
+    waPhone: '+6283835989728'
+  },
+  'FF-023': {
+    id: 'FF-023',
+    category: 'FREE FIRE',
+    title: 'FF-023',
+    sku: 'FF023-LVL56', 
+    status: 'SOLD OUT',
+    price: 'Rp 70.000',
+    priceRaw: 70000,
+    images: ['FF-023/sampul.png', 'FF-023/profile1.jpeg', 'FF-023/profile2.jpeg', 'FF-023/profile3.jpeg', 'FF-023/profile4.jpeg', 'FF-023/profile5.jpeg'],
+    specs: {
+      level: '56',
+      email: 'Terverifikasi',
+      skins: '35+ Skin Pilihan',
+      garansi: '15 Hari',
+      condition: 'Siap Main '
+    },
+    description: 'Akun Free Fire terbaik dengan level 56 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
+    waPhone: '+6283835989728'
+  },
   'ML-001': {
     id: 'ML-001', 
     category: 'MOBILE LEGENDS', 
