@@ -506,7 +506,7 @@ const accountsData = {
     category: 'MOBILE LEGENDS', 
     title: 'ML-003', 
     sku: 'ML003-LVL43', 
-    status: 'READY', 
+    status: 'SOLD OUT', 
     price: 'Rp 70.000', 
     priceRaw: 70000,
     images: ['ML-003/sampul.png', 'ML-003/profile.jpeg', 'ML-003/profile1.jpeg', 'ML-003/profile2.jpeg', 'ML-003/profile3.jpeg', 'ML-003/profile4.jpeg', 'ML-003/profile5.jpeg'], 
