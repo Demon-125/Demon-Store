@@ -491,7 +491,7 @@ const accountsData = {
     status: 'SOLD OUT', 
     price: 'Rp 150.000', 
     priceRaw: 150000,
-    images: ['ML-002/profile.jpeg', 'ML-002/profile1.jpeg', 'ML-002/profile2.jpeg', 'ML-002/profile3.jpeg', 'ML-002/profile4.jpeg', 'ML-002/profile5.jpeg', 'ML-002/profile6.jpeg'], 
+    images: ['ML-002/sampul.png', 'ML-002/profile.jpeg', 'ML-002/profile1.jpeg', 'ML-002/profile2.jpeg', 'ML-002/profile3.jpeg', 'ML-002/profile4.jpeg', 'ML-002/profile5.jpeg', 'ML-002/profile6.jpeg'], 
     specs: { 
       level: '34', 
       email: 'Terverifikasi', 
