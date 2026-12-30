@@ -451,7 +451,7 @@ const accountsData = {
     category: 'FREE FIRE',
     title: 'FF-024',
     sku: 'FF024-LVL56', 
-    status: 'READY',
+    status: 'SOLD OUT',
     price: 'Rp 45.000',
     priceRaw: 45000,
     images: ['FF-024/sampul.png', 'FF-024/profile1.jpeg', 'FF-024/profile2.jpeg', 'FF-024/profile3.jpeg', 'FF-024/profile4.jpeg', 'FF-024/profile5.jpeg', 'FF-024/profile6.jpeg'],
@@ -465,6 +465,29 @@ const accountsData = {
     description: 'Akun Free Fire terbaik dengan level 56 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
     waPhone: '+6283835989728'
   },
+   'FF-025': {
+    id: 'FF-025',
+    category: 'FREE FIRE',
+    title: 'FF-025',
+    sku: 'FF025-LVL61', 
+    status: 'READY',
+    price: 'Rp 150.000',
+    priceRaw: 150000,
+    images: ['FF-025/sampul.png', 'FF-025/profile1.jpeg', 'FF-025/profile2.jpeg', 'FF-025/profile3.jpeg', 'FF-025/profile4.jpeg', 'FF-025/profile5.jpeg', 'FF-025/profile6.jpeg'],
+    specs: {
+      level: '61',
+      email: 'Terverifikasi',
+      skins: '35+ Skin Pilihan',
+      garansi: '15 Hari',
+      condition: 'Siap Main '
+    },
+    description: 'Akun Free Fire terbaik dengan level 61 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
+    waPhone: '+6283835989728'
+  },
+
+
+
+
   'ML-001': {
     id: 'ML-001', 
     category: 'MOBILE LEGENDS', 
@@ -524,7 +547,7 @@ const accountsData = {
     category: 'MOBILE LEGENDS', 
     title: 'ML-004', 
     sku: 'ML004-LVL45', 
-    status: 'READY', 
+    status: 'SOLD OUT', 
     price: 'Rp 45.000', 
     priceRaw: 45000,
     images: ['ML-004/sampul.png', 'ML-004/profile.jpeg', 'ML-004/profile1.jpeg', 'ML-004/profile2.jpeg', 'ML-004/profile3.jpeg', 'ML-004/profile4.jpeg'], 
@@ -535,6 +558,24 @@ const accountsData = {
       condition: 'Siap Main' 
     },
     description: 'Akun Mobile Legends premium dengan level 45 dan koleksi skin lengkap. Email sudah terverifikasi dan siap untuk dimainkan langsung. Akun ini cocok untuk pemain yang menginginkan akun berkualitas tinggi dengan berbagai pilihan hero dan skin eksklusif.', 
+    waPhone: '+6283835989728'
+  },
+   'ML-005': {
+    id: 'ML-005', 
+    category: 'MOBILE LEGENDS', 
+    title: 'ML-005', 
+    sku: 'ML005-LVL43', 
+    status: 'SOLD OUT', 
+    price: 'Rp 90.000', 
+    priceRaw: 90000,
+    images: ['ML-005/sampul.png', 'ML-005/profile.jpeg', 'ML-005/profile1.jpeg', 'ML-005/profile2.jpeg', 'ML-005/profile3.jpeg', 'ML-005/profile4.jpeg', 'ML-005/profile5.jpeg'], 
+    specs: { 
+      level: '43', 
+      email: 'Terverifikasi', 
+      garansi: '15 Hari', 
+      condition: 'Siap Main' 
+    },
+    description: 'Akun Mobile Legends premium dengan level 43 dan koleksi skin lengkap. Email sudah terverifikasi dan siap untuk dimainkan langsung. Akun ini cocok untuk pemain yang menginginkan akun berkualitas tinggi dengan berbagai pilihan hero dan skin eksklusif.', 
     waPhone: '+6283835989728'
   },
 };
