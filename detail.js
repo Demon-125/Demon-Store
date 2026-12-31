@@ -578,6 +578,24 @@ const accountsData = {
     description: 'Akun Mobile Legends premium dengan level 43 dan koleksi skin lengkap. Email sudah terverifikasi dan siap untuk dimainkan langsung. Akun ini cocok untuk pemain yang menginginkan akun berkualitas tinggi dengan berbagai pilihan hero dan skin eksklusif.', 
     waPhone: '+6283835989728'
   },
+    'ML-006': {
+    id: 'ML-006', 
+    category: 'MOBILE LEGENDS', 
+    title: 'ML-006', 
+    sku: 'ML006-LVL36', 
+    status: 'READY', 
+    price: 'Rp 80.000', 
+    priceRaw: 80000,
+    images: ['ML-006/sampul.png', 'ML-006/profile.jpeg', 'ML-006/profile1.jpeg', 'ML-006/profile2.jpeg', 'ML-006/profile3.jpeg', 'ML-006/profile4.jpeg'], 
+    specs: { 
+      level: '36', 
+      email: 'Terverifikasi', 
+      garansi: '15 Hari', 
+      condition: 'Siap Main' 
+    },
+    description: 'Akun Mobile Legends premium dengan level 36 dan koleksi skin lengkap. Email sudah terverifikasi dan siap untuk dimainkan langsung. Akun ini cocok untuk pemain yang menginginkan akun berkualitas tinggi dengan berbagai pilihan hero dan skin eksklusif.', 
+    waPhone: '+6283835989728'
+  },
 };
 
 // Get account ID dari URL parameter
