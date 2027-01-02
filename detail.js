@@ -583,7 +583,7 @@ const accountsData = {
     category: 'MOBILE LEGENDS', 
     title: 'ML-006', 
     sku: 'ML006-LVL36', 
-    status: 'READY', 
+    status: 'SOLD OUT', 
     price: 'Rp 80.000', 
     priceRaw: 80000,
     images: ['ML-006/sampul.png', 'ML-006/profile.jpeg', 'ML-006/profile1.jpeg', 'ML-006/profile2.jpeg', 'ML-006/profile3.jpeg', 'ML-006/profile4.jpeg'], 
