@@ -484,6 +484,25 @@ const accountsData = {
     description: 'Akun Free Fire terbaik dengan level 61 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
     waPhone: '+6283835989728'
   },
+   'FF-026': {
+    id: 'FF-026',
+    category: 'FREE FIRE',
+    title: 'FF-026',
+    sku: 'FF026-LVL56', 
+    status: 'READY',
+    price: 'Rp 50.000',
+    priceRaw: 50000,
+    images: ['FF-026/sampul.png', 'FF-026/profile1.jpeg', 'FF-026/profile2.jpeg', 'FF-026/profile3.jpeg', 'FF-026/profile4.jpeg', 'FF-026/profile5.jpeg'],
+    specs: {
+      level: '56',
+      email: 'Terverifikasi',
+      skins: '35+ Skin Pilihan',
+      garansi: '15 Hari',
+      condition: 'Siap Main '
+    },
+    description: 'Akun Free Fire terbaik dengan level 56 dan koleksi skin pilihan. Email sudah fully verified dengan dukungan customer service 24/7. Akun ini adalah pilihan terjangkau untuk pemain yang menginginkan pengalaman bermain yang menyenangkan dengan berbagai pilihan skin.',
+    waPhone: '+6283835989728'
+  },
 
 
 
